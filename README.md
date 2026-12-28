@@ -1,7 +1,7 @@
-java-mini-project
+# java-mini-project
 
 Projects:
-1. Task 1: Student Grade Tracker (`task1-student-grade-tracker/StudentGradeTracker.java`)
+1. Student Grade Tracker (`task1-student-grade-tracker/StudentGradeTracker.java`)
    - Run: `javac StudentGradeTracker.java && java StudentGradeTracker`
-2. Task 4: Hotel Reservation System (`task4-hotel-reservation-system/HotelReservationSystem.java`)
+2. Hotel Reservation System (`task4-hotel-reservation-system/HotelReservationSystem.java`)
    - Run: `javac HotelReservationSystem.java && java HotelReservationSystem`
