@@ -1,4 +1,4 @@
-# CodeAlpha Java Programming Internship
+java-mini-project
 
 Completed tasks:
 1. Task 1: Student Grade Tracker (`task1-student-grade-tracker/StudentGradeTracker.java`)
